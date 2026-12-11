@@ -1,32 +1,24 @@
-# React + TypeScript + Vite
+# Book of Spells
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A League of Legends champion reference built with React, TypeScript, Vite, and Tailwind CSS. Book of Spells loads the current Data Dragon patch, lets you search champions, view OP.GG's recommended skill max order and per-level sequence, and inspect ability ranks, cooldowns, and resource costs by champion level.
 
-Currently, two official plugins are available:
+Skill max orders are read from OP.GG's highest-pick skill-order row for each champion (Global, Ranked, Emerald+, OP.GG's default role). Since GitHub Pages is static and OP.GG does not allow browser-side cross-origin scraping, GitHub Actions refreshes a JSON snapshot daily and on deployment. The app reads that snapshot on load and uses the selected champion's recommendation.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Run locally
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```sh
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Verify
+
+```sh
+npm run build
+npm run lint
+npm test
+```
+
+To publish on GitHub Pages, set the repository's Pages source to **GitHub Actions** and push to `main`. The workflow also runs daily to refresh the OP.GG snapshot.
+
+Champion data is loaded from Riot's public Data Dragon CDN and does not require an API key.

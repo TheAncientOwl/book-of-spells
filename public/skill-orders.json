@@ -1,0 +1,5041 @@
+{
+  "source": "OP.GG",
+  "generatedAt": "2026-12-11T21:59:11.790Z",
+  "dataDragonVersion": "16.24.1",
+  "filters": {
+    "region": "global",
+    "queue": "ranked",
+    "tier": "emerald_plus",
+    "position": "OP.GG default for each champion"
+  },
+  "champions": {
+    "Aatrox": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 83.94,
+      "winRate": 53.28,
+      "games": 1312,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/aatrox/build"
+    },
+    "Ahri": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "W",
+        "Q",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 63.4,
+      "winRate": 58.22,
+      "games": 991,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/ahri/build"
+    },
+    "Akali": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 78.29,
+      "winRate": 56.49,
+      "games": 1078,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/akali/build"
+    },
+    "Akshan": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "E",
+        "Q",
+        "Q",
+        "W",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 39.36,
+      "winRate": 57.14,
+      "games": 196,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/akshan/build"
+    },
+    "Alistar": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "W",
+        "Q",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 45.33,
+      "winRate": 71.57,
+      "games": 102,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/alistar/build"
+    },
+    "Ambessa": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 76.52,
+      "winRate": 50.88,
+      "games": 792,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/ambessa/build"
+    },
+    "Amumu": {
+      "maxOrder": [
+        "E",
+        "Q",
+        "W"
+      ],
+      "levelOrder": [
+        "W",
+        "E",
+        "Q",
+        "E",
+        "E",
+        "R",
+        "E",
+        "Q",
+        "E",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "W",
+        "W"
+      ],
+      "pickRate": 50.93,
+      "winRate": 69.51,
+      "games": 82,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/amumu/build"
+    },
+    "Anivia": {
+      "maxOrder": [
+        "E",
+        "Q",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "E",
+        "W",
+        "E",
+        "R",
+        "E",
+        "Q",
+        "E",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "W",
+        "W"
+      ],
+      "pickRate": 40.91,
+      "winRate": 54.25,
+      "games": 153,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/anivia/build"
+    },
+    "Annie": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 49.06,
+      "winRate": 63.39,
+      "games": 183,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/annie/build"
+    },
+    "Aphelios": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "Q",
+        "Q",
+        "E",
+        "Q",
+        "R",
+        "E",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W"
+      ],
+      "pickRate": 20.8,
+      "winRate": 60.24,
+      "games": 249,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/aphelios/build"
+    },
+    "Ashe": {
+      "maxOrder": [
+        "W",
+        "Q",
+        "E"
+      ],
+      "levelOrder": [
+        "W",
+        "Q",
+        "E",
+        "W",
+        "W",
+        "R",
+        "W",
+        "Q",
+        "W",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "E",
+        "E"
+      ],
+      "pickRate": 50.52,
+      "winRate": 60.34,
+      "games": 290,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/ashe/build"
+    },
+    "AurelionSol": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 33.33,
+      "winRate": 63.64,
+      "games": 44,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/aurelionsol/build"
+    },
+    "Aurora": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 68.37,
+      "winRate": 51.64,
+      "games": 335,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/aurora/build"
+    },
+    "Azir": {
+      "maxOrder": [
+        "W",
+        "Q",
+        "E"
+      ],
+      "levelOrder": [
+        "W",
+        "Q",
+        "E",
+        "W",
+        "W",
+        "R",
+        "W",
+        "Q",
+        "W",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "E",
+        "E"
+      ],
+      "pickRate": 71.43,
+      "winRate": 54.92,
+      "games": 315,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/azir/build"
+    },
+    "Bard": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 79.93,
+      "winRate": 64.57,
+      "games": 223,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/bard/build"
+    },
+    "Belveth": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "E",
+        "R",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 60.95,
+      "winRate": 66.41,
+      "games": 256,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/belveth/build"
+    },
+    "Blitzcrank": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 83.33,
+      "winRate": 66.53,
+      "games": 245,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/blitzcrank/build"
+    },
+    "Brand": {
+      "maxOrder": [
+        "W",
+        "Q",
+        "E"
+      ],
+      "levelOrder": [
+        "W",
+        "Q",
+        "E",
+        "W",
+        "W",
+        "R",
+        "W",
+        "Q",
+        "W",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "E",
+        "E"
+      ],
+      "pickRate": 59.42,
+      "winRate": 51.22,
+      "games": 41,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/brand/build"
+    },
+    "Braum": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 79.33,
+      "winRate": 76.97,
+      "games": 165,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/braum/build"
+    },
+    "Briar": {
+      "maxOrder": [
+        "W",
+        "Q",
+        "E"
+      ],
+      "levelOrder": [
+        "W",
+        "E",
+        "Q",
+        "W",
+        "W",
+        "R",
+        "W",
+        "Q",
+        "W",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "E",
+        "E"
+      ],
+      "pickRate": 56.88,
+      "winRate": 55.96,
+      "games": 277,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/briar/build"
+    },
+    "Caitlyn": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 49.54,
+      "winRate": 59.51,
+      "games": 647,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/caitlyn/build"
+    },
+    "Camille": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "W",
+        "Q",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 44.49,
+      "winRate": 53.18,
+      "games": 472,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/camille/build"
+    },
+    "Cassiopeia": {
+      "maxOrder": [
+        "E",
+        "Q",
+        "W"
+      ],
+      "levelOrder": [
+        "E",
+        "Q",
+        "W",
+        "E",
+        "E",
+        "R",
+        "E",
+        "Q",
+        "E",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "W",
+        "W"
+      ],
+      "pickRate": 32.16,
+      "winRate": 42.47,
+      "games": 73,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/cassiopeia/build"
+    },
+    "Chogath": {
+      "maxOrder": [
+        "E",
+        "Q",
+        "W"
+      ],
+      "levelOrder": [
+        "E",
+        "Q",
+        "W",
+        "E",
+        "E",
+        "R",
+        "E",
+        "Q",
+        "E",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "W",
+        "W"
+      ],
+      "pickRate": 55.4,
+      "winRate": 58.51,
+      "games": 241,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/chogath/build"
+    },
+    "Corki": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "E",
+        "Q",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "E",
+        "R",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 35.43,
+      "winRate": 59.85,
+      "games": 406,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/corki/build"
+    },
+    "Darius": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "W",
+        "Q",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 35.48,
+      "winRate": 52.94,
+      "games": 408,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/darius/build"
+    },
+    "Diana": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 44.1,
+      "winRate": 60.49,
+      "games": 243,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/diana/build"
+    },
+    "Draven": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 56.02,
+      "winRate": 65.42,
+      "games": 214,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/draven/build"
+    },
+    "DrMundo": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 71.99,
+      "winRate": 57.61,
+      "games": 401,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/drmundo/build"
+    },
+    "Ekko": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 53.13,
+      "winRate": 61.78,
+      "games": 416,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/ekko/build"
+    },
+    "Elise": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "W",
+        "Q",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 73.87,
+      "winRate": 66.56,
+      "games": 311,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/elise/build"
+    },
+    "Evelynn": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 48.12,
+      "winRate": 63.25,
+      "games": 166,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/evelynn/build"
+    },
+    "Ezreal": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 82.36,
+      "winRate": 57.04,
+      "games": 2153,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/ezreal/build"
+    },
+    "Fiddlesticks": {
+      "maxOrder": [
+        "W",
+        "Q",
+        "E"
+      ],
+      "levelOrder": [
+        "W",
+        "E",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "Q",
+        "W",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "E",
+        "E"
+      ],
+      "pickRate": 38.92,
+      "winRate": 56.94,
+      "games": 72,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/fiddlesticks/build"
+    },
+    "Fiora": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 65.64,
+      "winRate": 54.16,
+      "games": 661,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/fiora/build"
+    },
+    "Fizz": {
+      "maxOrder": [
+        "E",
+        "W",
+        "Q"
+      ],
+      "levelOrder": [
+        "E",
+        "W",
+        "Q",
+        "E",
+        "E",
+        "R",
+        "E",
+        "W",
+        "E",
+        "W",
+        "R",
+        "W",
+        "W",
+        "Q",
+        "Q"
+      ],
+      "pickRate": 52.96,
+      "winRate": 55.98,
+      "games": 393,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/fizz/build"
+    },
+    "Galio": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 54.25,
+      "winRate": 63.67,
+      "games": 479,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/galio/build"
+    },
+    "Gangplank": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "E",
+        "Q",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 37.96,
+      "winRate": 50.78,
+      "games": 451,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/gangplank/build"
+    },
+    "Garen": {
+      "maxOrder": [
+        "E",
+        "Q",
+        "W"
+      ],
+      "levelOrder": [
+        "E",
+        "Q",
+        "W",
+        "E",
+        "E",
+        "R",
+        "E",
+        "Q",
+        "E",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "W",
+        "W"
+      ],
+      "pickRate": 62.18,
+      "winRate": 57.12,
+      "games": 730,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/garen/build"
+    },
+    "Gnar": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 42.54,
+      "winRate": 55.26,
+      "games": 342,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/gnar/build"
+    },
+    "Gragas": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 37.12,
+      "winRate": 58.38,
+      "games": 173,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/gragas/build"
+    },
+    "Graves": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "E",
+        "Q",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 47.32,
+      "winRate": 57.9,
+      "games": 734,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/graves/build"
+    },
+    "Gwen": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 54.77,
+      "winRate": 51.97,
+      "games": 304,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/gwen/build"
+    },
+    "Hecarim": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "Q",
+        "E",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 53,
+      "winRate": 64.35,
+      "games": 460,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/hecarim/build"
+    },
+    "Heimerdinger": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 71.9,
+      "winRate": 52.32,
+      "games": 151,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/heimerdinger/build"
+    },
+    "Hwei": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 47.79,
+      "winRate": 56.31,
+      "games": 325,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/hwei/build"
+    },
+    "Illaoi": {
+      "maxOrder": [
+        "E",
+        "Q",
+        "W"
+      ],
+      "levelOrder": [
+        "W",
+        "E",
+        "Q",
+        "E",
+        "E",
+        "R",
+        "E",
+        "Q",
+        "E",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "W",
+        "W"
+      ],
+      "pickRate": 32.66,
+      "winRate": 50.88,
+      "games": 114,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/illaoi/build"
+    },
+    "Irelia": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "W",
+        "R",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 47.72,
+      "winRate": 53.16,
+      "games": 491,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/irelia/build"
+    },
+    "Ivern": {
+      "maxOrder": [
+        "E",
+        "Q",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "E",
+        "E",
+        "R",
+        "E",
+        "Q",
+        "E",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "W",
+        "W"
+      ],
+      "pickRate": 62.35,
+      "winRate": 61.39,
+      "games": 101,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/ivern/build"
+    },
+    "Janna": {
+      "maxOrder": [
+        "E",
+        "W",
+        "Q"
+      ],
+      "levelOrder": [
+        "W",
+        "Q",
+        "E",
+        "W",
+        "W",
+        "R",
+        "E",
+        "E",
+        "E",
+        "E",
+        "R",
+        "W",
+        "W",
+        "Q",
+        "Q"
+      ],
+      "pickRate": 23.46,
+      "winRate": 52.63,
+      "games": 19,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/janna/build"
+    },
+    "JarvanIV": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "E",
+        "Q",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 72.85,
+      "winRate": 66.23,
+      "games": 1001,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/jarvaniv/build"
+    },
+    "Jax": {
+      "maxOrder": [
+        "W",
+        "E",
+        "Q"
+      ],
+      "levelOrder": [
+        "E",
+        "Q",
+        "W",
+        "W",
+        "W",
+        "R",
+        "W",
+        "E",
+        "W",
+        "E",
+        "R",
+        "E",
+        "E",
+        "Q",
+        "Q"
+      ],
+      "pickRate": 54.19,
+      "winRate": 55.48,
+      "games": 730,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/jax/build"
+    },
+    "Jayce": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 26.36,
+      "winRate": 51.29,
+      "games": 388,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/jayce/build"
+    },
+    "Jhin": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 53.9,
+      "winRate": 57.77,
+      "games": 1757,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/jhin/build"
+    },
+    "Jinx": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "W",
+        "R",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 39.12,
+      "winRate": 59.91,
+      "games": 469,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/jinx/build"
+    },
+    "Kaisa": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 68.9,
+      "winRate": 59.41,
+      "games": 1865,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/kaisa/build"
+    },
+    "Kalista": {
+      "maxOrder": [
+        "E",
+        "Q",
+        "W"
+      ],
+      "levelOrder": [
+        "E",
+        "Q",
+        "W",
+        "E",
+        "E",
+        "R",
+        "E",
+        "Q",
+        "E",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "W",
+        "W"
+      ],
+      "pickRate": 57.08,
+      "winRate": 63.41,
+      "games": 246,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/kalista/build"
+    },
+    "Karma": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 64.89,
+      "winRate": 64.12,
+      "games": 170,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/karma/build"
+    },
+    "Karthus": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "Q",
+        "W",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 76.14,
+      "winRate": 55.76,
+      "games": 217,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/karthus/build"
+    },
+    "Kassadin": {
+      "maxOrder": [
+        "E",
+        "W",
+        "Q"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "E",
+        "E",
+        "R",
+        "E",
+        "W",
+        "E",
+        "W",
+        "R",
+        "W",
+        "W",
+        "Q",
+        "Q"
+      ],
+      "pickRate": 27.31,
+      "winRate": 64.71,
+      "games": 68,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/kassadin/build"
+    },
+    "Katarina": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 86.14,
+      "winRate": 62.66,
+      "games": 715,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/katarina/build"
+    },
+    "Kayle": {
+      "maxOrder": [
+        "E",
+        "Q",
+        "W"
+      ],
+      "levelOrder": [
+        "E",
+        "Q",
+        "W",
+        "E",
+        "E",
+        "R",
+        "E",
+        "Q",
+        "E",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "W",
+        "W"
+      ],
+      "pickRate": 57.37,
+      "winRate": 58.72,
+      "games": 109,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/kayle/build"
+    },
+    "Kayn": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 36.3,
+      "winRate": 59.29,
+      "games": 253,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/kayn/build"
+    },
+    "Kennen": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 34.19,
+      "winRate": 51.74,
+      "games": 172,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/kennen/build"
+    },
+    "Khazix": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "R",
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "W",
+        "R",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 29.7,
+      "winRate": 55.13,
+      "games": 234,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/khazix/build"
+    },
+    "Kindred": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "W",
+        "Q",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 74.62,
+      "winRate": 65.41,
+      "games": 344,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/kindred/build"
+    },
+    "Kled": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 47.09,
+      "winRate": 52.47,
+      "games": 162,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/kled/build"
+    },
+    "KogMaw": {
+      "maxOrder": [
+        "W",
+        "Q",
+        "E"
+      ],
+      "levelOrder": [
+        "W",
+        "Q",
+        "E",
+        "W",
+        "W",
+        "R",
+        "W",
+        "Q",
+        "W",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "E",
+        "E"
+      ],
+      "pickRate": 45.41,
+      "winRate": 57.14,
+      "games": 84,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/kogmaw/build"
+    },
+    "KSante": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 47.41,
+      "winRate": 45.76,
+      "games": 330,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/ksante/build"
+    },
+    "Leblanc": {
+      "maxOrder": [
+        "W",
+        "Q",
+        "E"
+      ],
+      "levelOrder": [
+        "W",
+        "Q",
+        "E",
+        "W",
+        "W",
+        "R",
+        "W",
+        "Q",
+        "W",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "E",
+        "E"
+      ],
+      "pickRate": 60.75,
+      "winRate": 55.27,
+      "games": 503,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/leblanc/build"
+    },
+    "LeeSin": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "E",
+        "Q",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 64.42,
+      "winRate": 60.85,
+      "games": 1709,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/leesin/build"
+    },
+    "Leona": {
+      "maxOrder": [
+        "W",
+        "E",
+        "Q"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "W",
+        "W",
+        "R",
+        "W",
+        "E",
+        "W",
+        "E",
+        "R",
+        "E",
+        "E",
+        "Q",
+        "Q"
+      ],
+      "pickRate": 53.01,
+      "winRate": 70.92,
+      "games": 141,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/leona/build"
+    },
+    "Lillia": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 74.71,
+      "winRate": 62.85,
+      "games": 576,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/lillia/build"
+    },
+    "Lissandra": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 74.41,
+      "winRate": 58.96,
+      "games": 753,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/lissandra/build"
+    },
+    "Locke": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 85.42,
+      "winRate": 55.29,
+      "games": 539,
+      "patch": null,
+      "url": "https://op.gg/lol/champions/locke/build"
+    },
+    "Lucian": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 49.86,
+      "winRate": 60.92,
+      "games": 522,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/lucian/build"
+    },
+    "Lulu": {
+      "maxOrder": [
+        "E",
+        "W",
+        "Q"
+      ],
+      "levelOrder": [
+        "E",
+        "Q",
+        "W",
+        "E",
+        "E",
+        "R",
+        "E",
+        "W",
+        "E",
+        "W",
+        "R",
+        "W",
+        "W",
+        "Q",
+        "Q"
+      ],
+      "pickRate": 40.93,
+      "winRate": 66.98,
+      "games": 212,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/lulu/build"
+    },
+    "Lux": {
+      "maxOrder": [
+        "E",
+        "Q",
+        "W"
+      ],
+      "levelOrder": [
+        "E",
+        "Q",
+        "W",
+        "E",
+        "E",
+        "R",
+        "E",
+        "Q",
+        "E",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "W",
+        "W"
+      ],
+      "pickRate": 60.11,
+      "winRate": 61.68,
+      "games": 214,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/lux/build"
+    },
+    "Malphite": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 43.93,
+      "winRate": 55.99,
+      "games": 409,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/malphite/build"
+    },
+    "Malzahar": {
+      "maxOrder": [
+        "E",
+        "Q",
+        "W"
+      ],
+      "levelOrder": [
+        "E",
+        "W",
+        "Q",
+        "E",
+        "E",
+        "R",
+        "E",
+        "Q",
+        "E",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "W",
+        "W"
+      ],
+      "pickRate": 55.64,
+      "winRate": 58.44,
+      "games": 385,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/malzahar/build"
+    },
+    "Maokai": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "W",
+        "Q",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 47.27,
+      "winRate": 73.08,
+      "games": 26,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/maokai/build"
+    },
+    "MasterYi": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 71.29,
+      "winRate": 60.51,
+      "games": 509,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/masteryi/build"
+    },
+    "Mel": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 67.38,
+      "winRate": 53.5,
+      "games": 157,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/mel/build"
+    },
+    "Milio": {
+      "maxOrder": [
+        "E",
+        "W",
+        "Q"
+      ],
+      "levelOrder": [
+        "E",
+        "W",
+        "Q",
+        "E",
+        "E",
+        "R",
+        "E",
+        "W",
+        "E",
+        "W",
+        "R",
+        "W",
+        "W",
+        "Q",
+        "Q"
+      ],
+      "pickRate": 53.4,
+      "winRate": 70.91,
+      "games": 110,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/milio/build"
+    },
+    "MissFortune": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 48.61,
+      "winRate": 63.66,
+      "games": 421,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/missfortune/build"
+    },
+    "MonkeyKing": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "E",
+        "Q",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 86.17,
+      "winRate": 59.89,
+      "games": 723,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/monkeyking/build"
+    },
+    "Mordekaiser": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 61.35,
+      "winRate": 54.33,
+      "games": 508,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/mordekaiser/build"
+    },
+    "Morgana": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 39.68,
+      "winRate": 52,
+      "games": 50,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/morgana/build"
+    },
+    "Naafiri": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 79.61,
+      "winRate": 60.03,
+      "games": 738,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/naafiri/build"
+    },
+    "Nami": {
+      "maxOrder": [
+        "W",
+        "E",
+        "Q"
+      ],
+      "levelOrder": [
+        "W",
+        "E",
+        "Q",
+        "W",
+        "W",
+        "R",
+        "W",
+        "E",
+        "W",
+        "E",
+        "R",
+        "E",
+        "E",
+        "Q",
+        "Q"
+      ],
+      "pickRate": 68.46,
+      "winRate": 65.92,
+      "games": 267,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/nami/build"
+    },
+    "Nasus": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 21.72,
+      "winRate": 50.94,
+      "games": 106,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/nasus/build"
+    },
+    "Nautilus": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 74.54,
+      "winRate": 63.91,
+      "games": 363,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/nautilus/build"
+    },
+    "Neeko": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 75.69,
+      "winRate": 63.3,
+      "games": 109,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/neeko/build"
+    },
+    "Nidalee": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 50.61,
+      "winRate": 59.94,
+      "games": 332,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/nidalee/build"
+    },
+    "Nilah": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 73.44,
+      "winRate": 65.96,
+      "games": 47,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/nilah/build"
+    },
+    "Nocturne": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 46.58,
+      "winRate": 62.5,
+      "games": 320,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/nocturne/build"
+    },
+    "Nunu": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 40.63,
+      "winRate": 61.54,
+      "games": 91,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/nunu/build"
+    },
+    "Olaf": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 62.2,
+      "winRate": 55.06,
+      "games": 474,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/olaf/build"
+    },
+    "Orianna": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 50.97,
+      "winRate": 51.72,
+      "games": 524,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/orianna/build"
+    },
+    "Ornn": {
+      "maxOrder": [
+        "W",
+        "Q",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "W",
+        "W",
+        "R",
+        "W",
+        "Q",
+        "W",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "E",
+        "E"
+      ],
+      "pickRate": 59.62,
+      "winRate": 54.38,
+      "games": 217,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/ornn/build"
+    },
+    "Pantheon": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "W",
+        "Q",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 50.9,
+      "winRate": 63.53,
+      "games": 85,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/pantheon/build"
+    },
+    "Poppy": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "E",
+        "Q",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 47.5,
+      "winRate": 52.63,
+      "games": 38,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/poppy/build"
+    },
+    "Pyke": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 86.16,
+      "winRate": 61.45,
+      "games": 249,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/pyke/build"
+    },
+    "Qiyana": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "W",
+        "R",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 49.25,
+      "winRate": 54.66,
+      "games": 461,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/qiyana/build"
+    },
+    "Quinn": {
+      "maxOrder": [
+        "W",
+        "Q",
+        "E"
+      ],
+      "levelOrder": [
+        "E",
+        "Q",
+        "W",
+        "W",
+        "W",
+        "R",
+        "W",
+        "Q",
+        "W",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "E",
+        "E"
+      ],
+      "pickRate": 63.55,
+      "winRate": 60.29,
+      "games": 68,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/quinn/build"
+    },
+    "Rakan": {
+      "maxOrder": [
+        "W",
+        "E",
+        "Q"
+      ],
+      "levelOrder": [
+        "W",
+        "E",
+        "Q",
+        "W",
+        "W",
+        "R",
+        "W",
+        "E",
+        "W",
+        "E",
+        "R",
+        "E",
+        "E",
+        "Q",
+        "Q"
+      ],
+      "pickRate": 32.72,
+      "winRate": 71.7,
+      "games": 53,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/rakan/build"
+    },
+    "Rammus": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "W",
+        "Q",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 67.69,
+      "winRate": 54.55,
+      "games": 44,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/rammus/build"
+    },
+    "RekSai": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 81.59,
+      "winRate": 55.49,
+      "games": 164,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/reksai/build"
+    },
+    "Rell": {
+      "maxOrder": [
+        "W",
+        "E",
+        "Q"
+      ],
+      "levelOrder": [
+        "W",
+        "Q",
+        "E",
+        "W",
+        "W",
+        "R",
+        "W",
+        "E",
+        "W",
+        "E",
+        "R",
+        "E",
+        "E",
+        "Q",
+        "Q"
+      ],
+      "pickRate": 83.96,
+      "winRate": 70.7,
+      "games": 157,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/rell/build"
+    },
+    "Renata": {
+      "maxOrder": [
+        "E",
+        "W",
+        "Q"
+      ],
+      "levelOrder": [
+        "E",
+        "Q",
+        "W",
+        "E",
+        "E",
+        "R",
+        "E",
+        "W",
+        "E",
+        "W",
+        "R",
+        "W",
+        "W",
+        "Q",
+        "Q"
+      ],
+      "pickRate": 67.39,
+      "winRate": 58.06,
+      "games": 31,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/renata/build"
+    },
+    "Renekton": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 53.76,
+      "winRate": 55.2,
+      "games": 558,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/renekton/build"
+    },
+    "Rengar": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 81.58,
+      "winRate": 60.79,
+      "games": 403,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/rengar/build"
+    },
+    "Riven": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 56.46,
+      "winRate": 55.93,
+      "games": 236,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/riven/build"
+    },
+    "Rumble": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "E",
+        "Q",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 56.29,
+      "winRate": 50.59,
+      "games": 255,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/rumble/build"
+    },
+    "Ryze": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "E",
+        "Q",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 60.46,
+      "winRate": 57.04,
+      "games": 419,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/ryze/build"
+    },
+    "Samira": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 81.48,
+      "winRate": 66.94,
+      "games": 242,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/samira/build"
+    },
+    "Sejuani": {
+      "maxOrder": [
+        "W",
+        "Q",
+        "E"
+      ],
+      "levelOrder": [
+        "E",
+        "W",
+        "Q",
+        "W",
+        "W",
+        "R",
+        "W",
+        "Q",
+        "W",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "E",
+        "E"
+      ],
+      "pickRate": 78.28,
+      "winRate": 68.79,
+      "games": 173,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/sejuani/build"
+    },
+    "Senna": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 66.67,
+      "winRate": 57.14,
+      "games": 252,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/senna/build"
+    },
+    "Seraphine": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 50.29,
+      "winRate": 56.32,
+      "games": 87,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/seraphine/build"
+    },
+    "Sett": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 46.96,
+      "winRate": 57.78,
+      "games": 379,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/sett/build"
+    },
+    "Shaco": {
+      "maxOrder": [
+        "E",
+        "Q",
+        "W"
+      ],
+      "levelOrder": [
+        "W",
+        "Q",
+        "E",
+        "E",
+        "E",
+        "R",
+        "E",
+        "Q",
+        "E",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "W",
+        "W"
+      ],
+      "pickRate": 37.83,
+      "winRate": 55.45,
+      "games": 101,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/shaco/build"
+    },
+    "Shen": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 78.12,
+      "winRate": 54.62,
+      "games": 357,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/shen/build"
+    },
+    "Shyvana": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 63.13,
+      "winRate": 57.94,
+      "games": 214,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/shyvana/build"
+    },
+    "Singed": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "Q",
+        "W",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 51.08,
+      "winRate": 61.97,
+      "games": 213,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/singed/build"
+    },
+    "Sion": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 41.69,
+      "winRate": 52.61,
+      "games": 306,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/sion/build"
+    },
+    "Sivir": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "W",
+        "Q",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "W",
+        "R",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 26.65,
+      "winRate": 58.06,
+      "games": 186,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/sivir/build"
+    },
+    "Skarner": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 79.45,
+      "winRate": 70.69,
+      "games": 116,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/skarner/build"
+    },
+    "Smolder": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 78.54,
+      "winRate": 62.29,
+      "games": 472,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/smolder/build"
+    },
+    "Sona": {
+      "maxOrder": [
+        "W",
+        "Q",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "W",
+        "W",
+        "R",
+        "W",
+        "Q",
+        "W",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "E",
+        "E"
+      ],
+      "pickRate": 31.58,
+      "winRate": 62.5,
+      "games": 24,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/sona/build"
+    },
+    "Soraka": {
+      "maxOrder": [
+        "W",
+        "Q",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "W",
+        "W",
+        "R",
+        "W",
+        "Q",
+        "W",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "E",
+        "E"
+      ],
+      "pickRate": 39.55,
+      "winRate": 56.6,
+      "games": 53,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/soraka/build"
+    },
+    "Swain": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 60.47,
+      "winRate": 66.67,
+      "games": 78,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/swain/build"
+    },
+    "Sylas": {
+      "maxOrder": [
+        "W",
+        "E",
+        "Q"
+      ],
+      "levelOrder": [
+        "E",
+        "W",
+        "Q",
+        "W",
+        "W",
+        "R",
+        "W",
+        "E",
+        "W",
+        "E",
+        "R",
+        "E",
+        "E",
+        "Q",
+        "Q"
+      ],
+      "pickRate": 57.19,
+      "winRate": 55.58,
+      "games": 493,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/sylas/build"
+    },
+    "Syndra": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "W",
+        "R",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 33.51,
+      "winRate": 55.15,
+      "games": 388,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/syndra/build"
+    },
+    "TahmKench": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 63.22,
+      "winRate": 65.45,
+      "games": 55,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/tahmkench/build"
+    },
+    "Taliyah": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 69.67,
+      "winRate": 56.25,
+      "games": 448,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/taliyah/build"
+    },
+    "Talon": {
+      "maxOrder": [
+        "W",
+        "Q",
+        "E"
+      ],
+      "levelOrder": [
+        "W",
+        "Q",
+        "E",
+        "W",
+        "W",
+        "R",
+        "W",
+        "Q",
+        "W",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "E",
+        "E"
+      ],
+      "pickRate": 53.18,
+      "winRate": 59.75,
+      "games": 569,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/talon/build"
+    },
+    "Taric": {
+      "maxOrder": [
+        "E",
+        "Q",
+        "W"
+      ],
+      "levelOrder": [
+        "E",
+        "Q",
+        "W",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "E",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "W",
+        "W"
+      ],
+      "pickRate": 28.57,
+      "winRate": 75,
+      "games": 8,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/taric/build"
+    },
+    "Teemo": {
+      "maxOrder": [
+        "E",
+        "Q",
+        "W"
+      ],
+      "levelOrder": [
+        "E",
+        "Q",
+        "W",
+        "E",
+        "E",
+        "R",
+        "E",
+        "Q",
+        "E",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "W",
+        "W"
+      ],
+      "pickRate": 44.34,
+      "winRate": 57.61,
+      "games": 243,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/teemo/build"
+    },
+    "Thresh": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 66.31,
+      "winRate": 64.31,
+      "games": 311,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/thresh/build"
+    },
+    "Tristana": {
+      "maxOrder": [
+        "E",
+        "Q",
+        "W"
+      ],
+      "levelOrder": [
+        "E",
+        "W",
+        "Q",
+        "E",
+        "E",
+        "R",
+        "E",
+        "Q",
+        "E",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "W",
+        "W"
+      ],
+      "pickRate": 37.17,
+      "winRate": 64.47,
+      "games": 197,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/tristana/build"
+    },
+    "Trundle": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 63.84,
+      "winRate": 51.75,
+      "games": 143,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/trundle/build"
+    },
+    "Tryndamere": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "E",
+        "Q",
+        "Q",
+        "W",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 29.83,
+      "winRate": 47.98,
+      "games": 173,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/tryndamere/build"
+    },
+    "TwistedFate": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 47.61,
+      "winRate": 59.24,
+      "games": 925,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/twistedfate/build"
+    },
+    "Twitch": {
+      "maxOrder": [
+        "E",
+        "Q",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "E",
+        "E",
+        "R",
+        "E",
+        "Q",
+        "E",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "W",
+        "W"
+      ],
+      "pickRate": 69.65,
+      "winRate": 64.25,
+      "games": 358,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/twitch/build"
+    },
+    "Udyr": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "R",
+        "Q",
+        "R",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "E",
+        "E",
+        "W"
+      ],
+      "pickRate": 53.15,
+      "winRate": 57.63,
+      "games": 59,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/udyr/build"
+    },
+    "Urgot": {
+      "maxOrder": [
+        "W",
+        "E",
+        "Q"
+      ],
+      "levelOrder": [
+        "E",
+        "W",
+        "Q",
+        "W",
+        "W",
+        "R",
+        "W",
+        "E",
+        "W",
+        "E",
+        "R",
+        "E",
+        "E",
+        "Q",
+        "Q"
+      ],
+      "pickRate": 31.69,
+      "winRate": 48.28,
+      "games": 58,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/urgot/build"
+    },
+    "Varus": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 28.2,
+      "winRate": 53.61,
+      "games": 97,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/varus/build"
+    },
+    "Vayne": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 76.59,
+      "winRate": 63.5,
+      "games": 337,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/vayne/build"
+    },
+    "Veigar": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 52.93,
+      "winRate": 50.23,
+      "games": 217,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/veigar/build"
+    },
+    "Velkoz": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 51,
+      "winRate": 58.82,
+      "games": 102,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/velkoz/build"
+    },
+    "Vex": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "E",
+        "Q",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 66.09,
+      "winRate": 58.77,
+      "games": 308,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/vex/build"
+    },
+    "Vi": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 75,
+      "winRate": 61.58,
+      "games": 570,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/vi/build"
+    },
+    "Viego": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 41.05,
+      "winRate": 57.93,
+      "games": 523,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/viego/build"
+    },
+    "Viktor": {
+      "maxOrder": [
+        "E",
+        "Q",
+        "W"
+      ],
+      "levelOrder": [
+        "E",
+        "Q",
+        "W",
+        "Q",
+        "E",
+        "W",
+        "E",
+        "E",
+        "R",
+        "E",
+        "Q",
+        "E",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "W",
+        "W"
+      ],
+      "pickRate": 45.45,
+      "winRate": 0,
+      "games": 5,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/viktor/build"
+    },
+    "Vladimir": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 45.24,
+      "winRate": 60.32,
+      "games": 252,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/vladimir/build"
+    },
+    "Volibear": {
+      "maxOrder": [
+        "W",
+        "Q",
+        "E"
+      ],
+      "levelOrder": [
+        "E",
+        "Q",
+        "W",
+        "W",
+        "W",
+        "R",
+        "W",
+        "Q",
+        "W",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "E",
+        "E"
+      ],
+      "pickRate": 39.13,
+      "winRate": 47.11,
+      "games": 225,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/volibear/build"
+    },
+    "Warwick": {
+      "maxOrder": [
+        "W",
+        "Q",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "W",
+        "W",
+        "R",
+        "W",
+        "Q",
+        "W",
+        "Q",
+        "R",
+        "Q",
+        "Q",
+        "E",
+        "E"
+      ],
+      "pickRate": 72.83,
+      "winRate": 65.67,
+      "games": 201,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/warwick/build"
+    },
+    "Xayah": {
+      "maxOrder": [
+        "E",
+        "W",
+        "Q"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "E",
+        "E",
+        "R",
+        "E",
+        "W",
+        "E",
+        "W",
+        "R",
+        "W",
+        "W",
+        "Q",
+        "Q"
+      ],
+      "pickRate": 60.46,
+      "winRate": 60.68,
+      "games": 763,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/xayah/build"
+    },
+    "Xerath": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 53.6,
+      "winRate": 59.49,
+      "games": 395,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/xerath/build"
+    },
+    "XinZhao": {
+      "maxOrder": [
+        "W",
+        "E",
+        "Q"
+      ],
+      "levelOrder": [
+        "E",
+        "W",
+        "Q",
+        "W",
+        "W",
+        "R",
+        "W",
+        "E",
+        "W",
+        "E",
+        "R",
+        "E",
+        "E",
+        "Q",
+        "Q"
+      ],
+      "pickRate": 64.57,
+      "winRate": 65.28,
+      "games": 288,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/xinzhao/build"
+    },
+    "Yasuo": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 48.85,
+      "winRate": 59.93,
+      "games": 594,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/yasuo/build"
+    },
+    "Yone": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 76.27,
+      "winRate": 53.17,
+      "games": 1260,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/yone/build"
+    },
+    "Yorick": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 58.92,
+      "winRate": 51.7,
+      "games": 294,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/yorick/build"
+    },
+    "Yunara": {
+      "maxOrder": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "W",
+        "Q",
+        "W",
+        "R",
+        "W",
+        "W",
+        "E",
+        "E"
+      ],
+      "pickRate": 52.04,
+      "winRate": 65.68,
+      "games": 370,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/yunara/build"
+    },
+    "Yuumi": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "Q",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 30,
+      "winRate": 67.57,
+      "games": 111,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/yuumi/build"
+    },
+    "Zaahen": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 61.06,
+      "winRate": 59.45,
+      "games": 439,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/zaahen/build"
+    },
+    "Zac": {
+      "maxOrder": [
+        "E",
+        "W",
+        "Q"
+      ],
+      "levelOrder": [
+        "W",
+        "Q",
+        "E",
+        "E",
+        "E",
+        "R",
+        "E",
+        "W",
+        "E",
+        "W",
+        "R",
+        "W",
+        "W",
+        "Q",
+        "Q"
+      ],
+      "pickRate": 64.34,
+      "winRate": 60.83,
+      "games": 240,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/zac/build"
+    },
+    "Zed": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "E",
+        "R",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 40.22,
+      "winRate": 52.4,
+      "games": 584,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/zed/build"
+    },
+    "Zeri": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "E",
+        "R",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 46.71,
+      "winRate": 60.37,
+      "games": 376,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/zeri/build"
+    },
+    "Ziggs": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 55.66,
+      "winRate": 52.44,
+      "games": 246,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/ziggs/build"
+    },
+    "Zilean": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 49.15,
+      "winRate": 63.79,
+      "games": 58,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/zilean/build"
+    },
+    "Zoe": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "E",
+        "W",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 70.33,
+      "winRate": 58.38,
+      "games": 358,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/zoe/build"
+    },
+    "Zyra": {
+      "maxOrder": [
+        "Q",
+        "E",
+        "W"
+      ],
+      "levelOrder": [
+        "Q",
+        "W",
+        "E",
+        "Q",
+        "Q",
+        "R",
+        "Q",
+        "E",
+        "Q",
+        "E",
+        "R",
+        "E",
+        "E",
+        "W",
+        "W"
+      ],
+      "pickRate": 85.71,
+      "winRate": 59.42,
+      "games": 414,
+      "patch": "16.24",
+      "url": "https://op.gg/lol/champions/zyra/build"
+    }
+  }
+}
