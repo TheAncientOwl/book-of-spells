@@ -79,6 +79,47 @@
   font-size: 8px;
 }
 
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.github-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 9px;
+  border: 1px solid rgba(133, 154, 165, 0.26);
+  border-radius: 999px;
+  color: #b7c1c6;
+  background: rgba(255, 255, 255, 0.035);
+  font-size: 9px;
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    border-color 160ms ease,
+    color 160ms ease,
+    background-color 160ms ease;
+}
+
+.github-link:hover {
+  border-color: rgba(201, 168, 96, 0.55);
+  color: #f0dfb0;
+  background: rgba(201, 168, 96, 0.09);
+}
+
+.github-link:focus-visible {
+  outline: 2px solid #d3b46d;
+  outline-offset: 3px;
+}
+
+.github-link svg {
+  width: 13px;
+  height: 13px;
+  fill: currentColor;
+}
+
 .live-indicator span,
 .patch-badge span {
   width: 6px;
@@ -1203,6 +1244,10 @@ input:focus-visible {
 @media (max-width: 380px) {
   .champion-count {
     display: none;
+  }
+
+  .github-link {
+    padding: 7px 8px;
   }
 
   .spell-icon-wrap {
