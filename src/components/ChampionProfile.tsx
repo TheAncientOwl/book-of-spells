@@ -47,6 +47,10 @@ export function ChampionProfile({
               className='champion-portrait'
               src={`${DATA_DRAGON}/cdn/${version}/img/champion/${champion.id}.png`}
               alt={`${champion.name} portrait`}
+              width='86'
+              height='86'
+              fetchPriority='high'
+              decoding='async'
             />
           </div>
           <div className='level-badge'>

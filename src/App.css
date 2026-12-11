@@ -154,7 +154,12 @@
 
 .card-content {
   position: relative;
+  min-height: 880px;
   padding: 27px 32px 0;
+}
+
+.card-content.compact-content {
+  min-height: 680px;
 }
 
 .eyebrow,
@@ -1019,12 +1024,16 @@
 
 .loading-state {
   display: flex;
-  min-height: 350px;
+  min-height: 780px;
   align-items: center;
   justify-content: center;
   gap: 12px;
   color: #9aa8ad;
   font-size: 13px;
+}
+
+.loading-state.compact-loading {
+  min-height: 580px;
 }
 
 .loader {
@@ -1106,7 +1115,20 @@ input:focus-visible {
   }
 
   .card-content {
+    min-height: 1080px;
     padding: 20px 14px 0;
+  }
+
+  .card-content.compact-content {
+    min-height: 820px;
+  }
+
+  .loading-state {
+    min-height: 980px;
+  }
+
+  .loading-state.compact-loading {
+    min-height: 720px;
   }
 
   .champion-header {

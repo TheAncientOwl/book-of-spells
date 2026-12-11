@@ -93,7 +93,13 @@ function App() {
       <div className='ambient ambient-two' aria-hidden='true' />
       <header className='page-brand mx-auto mb-5 flex max-w-3xl items-center justify-between'>
         <div className='flex items-center gap-3'>
-          <img className='brand-mark' src={`${import.meta.env.BASE_URL}favicon.svg`} alt='' />
+          <img
+            className='brand-mark'
+            src={`${import.meta.env.BASE_URL}favicon.svg`}
+            alt=''
+            width='38'
+            height='38'
+          />
           <div>
             <p className='brand-name'>
               BOOK<span> OF </span>SPELLS
@@ -125,7 +131,9 @@ function App() {
 
       <section className='dashboard-card mx-auto max-w-3xl'>
         <div className='card-glow' aria-hidden='true' />
-        <div className='card-content'>
+        <div
+          className={`card-content ${descriptionPreference.enabled ? '' : 'compact-content'}`}
+        >
           <ChampionSelector
             champions={champions}
             championId={championId}
@@ -148,7 +156,10 @@ function App() {
               </button>
             </div>
           ) : catalogLoading || championLoading ? (
-            <div className='loading-state' role='status'>
+            <div
+              className={`loading-state ${descriptionPreference.enabled ? '' : 'compact-loading'}`}
+              role='status'
+            >
               <span className='loader' />
               <span>{catalogLoading ? 'Loading the Rift…' : 'Summoning champion data…'}</span>
             </div>

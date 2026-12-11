@@ -40,6 +40,9 @@ export function AbilityList({
                 <img
                   src={`${DATA_DRAGON}/cdn/${version}/img/${isPassiveAbility ? 'passive' : 'spell'}/${ability.image.full}`}
                   alt=''
+                  width='43'
+                  height='43'
+                  decoding='async'
                 />
                 <span className='key-chip'>{ability.key}</span>
               </div>

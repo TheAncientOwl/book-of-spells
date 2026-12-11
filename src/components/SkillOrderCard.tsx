@@ -57,6 +57,9 @@ export function SkillOrderCard({
                       <img
                         src={`${DATA_DRAGON}/cdn/${version}/img/spell/${spell.image.full}`}
                         alt=''
+                        width='32'
+                        height='32'
+                        decoding='async'
                       />
                       <span className={`skill-order-key skill-order-key-${key.toLowerCase()}`}>
                         {key}

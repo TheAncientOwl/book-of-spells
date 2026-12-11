@@ -107,7 +107,13 @@ export function ChampionSelector({
                 aria-selected={item.id === championId}
                 onClick={() => chooseChampion(item.id)}
               >
-                <img src={`${DATA_DRAGON}/cdn/${version}/img/champion/${item.id}.png`} alt='' />
+                <img
+                  src={`${DATA_DRAGON}/cdn/${version}/img/champion/${item.id}.png`}
+                  alt=''
+                  width='32'
+                  height='32'
+                  decoding='async'
+                />
                 <span>{item.name}</span>
                 <small>{item.title}</small>
               </button>
