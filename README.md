@@ -22,3 +22,11 @@ npm test
 To publish on GitHub Pages, set the repository's Pages source to **GitHub Actions** and push to `main`. The workflow also runs daily to refresh the OP.GG snapshot.
 
 Champion data is loaded from Riot's public Data Dragon CDN and does not require an API key.
+
+## Code layout
+
+- `src/App.tsx` coordinates app state and page layout.
+- `src/components/` contains the champion selector, profile, abilities, and skill-order UI.
+- `src/hooks/` contains the champion-data and skill-order loading flows.
+- `src/lib/` contains Data Dragon helpers and skill-order parsing/rank calculations.
+- `src/types.ts` contains shared data types.
