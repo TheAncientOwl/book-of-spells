@@ -4,6 +4,8 @@ A League of Legends champion reference built with React, TypeScript, Vite, and T
 
 Skill max orders are read from OP.GG's highest-pick skill-order row for each champion (Global, Ranked, Emerald+, OP.GG's default role). Since GitHub Pages is static and OP.GG does not allow browser-side cross-origin scraping, GitHub Actions refreshes a JSON snapshot daily and on deployment. The app reads that snapshot on load and uses the selected champion's recommendation.
 
+Check it out live [here](https://theancientowl.github.io/book-of-spells/)! :D
+
 ## Run locally
 
 ```sh
